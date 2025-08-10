@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Kabin's Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <header>
+    <h1>Kabin Subbinath</h1>
+    <nav>
+      <a href="#hero">Home</a>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#resume">Resume</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="social-links">
+      <a href="https://www.instagram.com/yourusername" target="_blank"><i class="fab fa-instagram"></i></a>
+      <a href="https://www.linkedin.com/in/yourusername" target="_blank"><i class="fab fa-linkedin"></i></a>
+      <a href="https://www.facebook.com/yourusername" target="_blank"><i class="fab fa-facebook"></i></a>
+    </div>
+  </header>
+
+  <section id="hero" class="hero">
+    <img src="image/OIP(2).jpg" alt="Kabin's Photo" class="profile-pic">
+    <h2>Hi, I'm Kabin Subbinath </h2><br>
+    <h3>Aspiring Web Developer & Game developer & Data Analyst </h3>
+  </section>
+
+  <section id="about" class="about">
+    <h2>About Me</h2>
+    <p>Hi, I'm kabin subbinath.A — a tech enthusiast and aspiring full-stack developer with a passion for creating efficient, scalable, and user-friendly web applications. 
+  <br><br>
+  I have hands-on experience in front-end technologies like HTML, CSS, and JavaScript, and I’m continuously learning backend tools such as Python, Node.js, and MongoDB. I'm also interested in data science and have explored projects involving data analytics using Python, Matplotlib, and Seaborn.
+  <br><br>
+  Currently pursuing my degree in Artificial Intelligence & Data Science, I enjoy turning complex problems into simple, elegant solutions. I believe in learning by doing and love collaborating on real-world projects that make an impact.
+  <br><br>
+  When I'm not coding, you’ll find me exploring tech trends, contributing to team projects, or learning something new on platforms like LinkedIn and GitHub.</p>
+    <div class="skills">
+      <h3>Skills:</h3>
+      <ul>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+        <li>Python</li>
+        <li>C</li>
+        <li>C++</li>
+        <li>Bootstrap</li>
+        <li>MongoDB</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="projects" class="projects">
+    <h2>My Projects</h2>
+    <div class="project-list">
+      <div class="project">
+        <h3>🧮 Calculator App</h3>
+        <p>A responsive calculator built using HTML, CSS, and JavaScript with keyboard input support.</p>
+        <a href="../calculator/index.html" target="_blank">View Project →</a>
+      </div>
+      <div class="project">
+        <h3>🌐 Portfolio Website</h3>
+        <p>This portfolio website showcases my bio, skills, and projects with a clean design.</p>
+        <a href="portfolio.html" target="_blank">View Project →</a>
+      </div>
+      <div class="project">
+        <h3>🚀 Landing Page</h3>
+        <p>A modern and responsive landing page design using HTML, CSS, and JavaScript.</p>
+        <a href="../landingpage/index.html" target="_blank">View Project →</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="resume" class="resume">
+    <h2>Resume</h2>
+    <p>Download my resume to learn more about my education, skills, and experiences.</p>
+    <a href="resume.pdf" download class="btn">Download Resume</a>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>Contact Me</h2>
+    <div class="contact-details">
+      <div class="contact-item">
+        <i class="fas fa-envelope"></i>
+        <span id="email">subbinathakabin@gmail.com</span>
+        <button onclick="copyText('email')"></button>
+      </div>
+      <div class="contact-item">
+        <i class="fas fa-phone"></i>
+        <span id="phone">9629203655</span>
+        <button onclick="copyText('phone')"></button>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Kabin | Built with ❤</p>
+  </footer>
+
+  <script>
+    function copyText(id) {
+      const text = document.getElementById(id).innerText;
+      navigator.clipboard.writeText(text).then(() => {
+        alert($);
+      });
+    }
+  </script>
+</body>
+</html>

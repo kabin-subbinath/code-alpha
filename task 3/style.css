@@ -1,0 +1,263 @@
+/* Smooth Scroll */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body */
+body {
+  background: #fff;
+  color: #222;
+  font-family: 'Segoe UI', sans-serif;
+  min-height: 100vh; 
+  padding-bottom: 50px;
+}
+
+/* Header */
+header {
+  /* Remove these two lines if they exist */
+  /* position: sticky; */
+  /* top: 0; */
+
+  /* Keep the rest */
+  z-index: 1000;
+  background-image: url('image/OIP\ \(2\).jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  padding: 70px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.3); /* optional */
+}
+
+/* Header Name */
+header h1 {
+  font-size: 26px;
+  font-weight: bold;
+  color: #222;
+}
+
+/* Header Right (Nav + Social Links) */
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+/* Navigation */
+nav a {
+  color: #222;
+  text-decoration: none;
+  margin-left: 20px;
+  font-weight: 500;
+}
+
+nav a:hover {
+  color: #0073e6;
+}
+
+/* Social Links */
+.social-links a {
+  margin-left: 10px;
+  color: #222;
+  font-size: 20px;
+  transition: color 0.3s;
+}
+
+.social-links a:hover {
+  color: #0073e6;
+}
+
+/* Hero Section */
+.hero {
+  background: #f9f9f9;
+  padding: 100px 60px;
+  text-align: left;
+}
+
+.hero h2 {
+  font-size: 28px;
+  margin-bottom: 10px;
+  color: #222;
+}
+
+.hero p {
+  font-size: 18px;
+  color: #555;
+}
+
+.profile-pic {
+  display: block;
+  margin: 0 auto;
+  width: 250px;
+  height: 250px;
+  border-radius: 50%;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* Section Styling */
+section {
+  padding: 60px 60px;
+  width: 100%;
+  max-width: none;
+  text-align: left;
+  word-spacing: 4px;
+}
+
+h2 {
+  font-size: 26px;
+  margin-bottom: 20px;
+  color: #222;
+  display: inline-block;
+  padding-bottom: 5px;
+  border-bottom: 2px solid #0073e6;
+}
+
+/* About */
+.about p {
+  font-size: 16px;
+  line-height: 1.7;
+  color: #444;
+  text-align: justify;
+}
+
+.skills {
+  margin-top: 20px;
+}
+
+.skills ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  list-style: none;
+}
+
+.skills li {
+  background-color: #e0e0e0;
+  padding: 10px 15px;
+  border-radius: 10px;
+  font-size: 14px;
+  color: #333;
+}
+
+/* Projects */
+.project-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+.project {
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  border: 1px solid #ddd;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.project:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 12px rgba(0,115,230,0.2);
+}
+
+.project h3 {
+  margin-bottom: 10px;
+  color: #0073e6;
+}
+
+.project p {
+  color: #555;
+}
+
+.project a {
+  display: inline-block;
+  margin-top: 10px;
+  color: #0073e6;
+  text-decoration: none;
+}
+
+/* Resume Section */
+.resume {
+  padding: 60px 20px;
+  background-color: #fafafa;
+  text-align: center;
+}
+
+.resume h2 {
+  font-size: 26px;
+  margin-bottom: 20px;
+  color: #0073e6;
+}
+
+.resume p {
+  color: #555;
+  font-size: 16px;
+  margin-bottom: 20px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 12px 25px;
+  background-color: #0073e6;
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+  border-radius: 8px;
+  transition: background 0.3s ease;
+}
+
+.btn:hover {
+  background-color: #005bb5;
+}
+
+/* Contact Section */
+.contact form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.contact input,
+.contact textarea {
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 16px;
+  color: #222;
+  background-color: #fff;
+}
+
+.contact button {
+  padding: 12px;
+  background-color: #0073e6;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.contact button:hover {
+  background-color: #005bb5;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 30px;
+  font-size: 14px;
+  color: #555;
+  background-color: #f1f1f1;
+  margin-top: 40px;
+}
